@@ -5,13 +5,13 @@ Agent skills for designing and reviewing **SwiftUI iOS apps**. They encode senio
 Install on Cursor, Codex, Claude Code, and other agents that read `SKILL.md`:
 
 ```bash
-npx skills add <your-github-user>/ios-ux-skills
+npx skills add ratul0/ios-ux-skills
 ```
 
 Or clone into a project:
 
 ```bash
-git clone https://github.com/<your-github-user>/ios-ux-skills.git
+git clone https://github.com/ratul0/ios-ux-skills.git
 ```
 
 The `npx skills` CLI discovers every `skills/*/SKILL.md` in this repo.
